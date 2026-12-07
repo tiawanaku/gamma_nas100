@@ -95,3 +95,12 @@ Los niveles GEX vienen de opciones sobre **NDX / QQQ / NQ**. El CFD no cotiza al
 ## 6. Lecciones aprendidas
 - **07-dic-2026:** en los primeros 15–30 minutos la vista **VOLUME** tiene muy pocos contratos y puede dar walls engañosos. Comparar siempre con la vista **OPEN INTEREST**. Si se contradicen, manda la de mayor magnitud de gamma y se reduce el tamaño de la posición.
 - El spot de pre-market puede estar desactualizado: medir el offset del CFD solo con datos en vivo (después de las 09:30).
+
+## 7. Volume vs Open Interest (Unusual Whales)
+- **OI GEX:** posiciones abiertas al inicio del día (la OCC actualiza el OI una vez por noche). Es el posicionamiento heredado. Durante el día solo cambia porque la gamma de cada contrato varía con el precio y el tiempo.
+- **Volume GEX:** gamma de los contratos negociados hoy (flujo intradía). Crece durante la sesión. No distingue apertura de cierre.
+- **Lectura combinada:**
+  - Los dos con el mismo signo → régimen claro.
+  - Volume opuesto y de mayor magnitud que OI → el flujo del día neutraliza el régimen heredado. Esperar menos tendencia y más rango entre nodos; reducir tamaño.
+- Confirmar con el movimiento implícito: si se reduce durante la sesión, la volatilidad se está comprimiendo.
+- El 0DTE concentra la gamma en los strikes cercanos al spot a medida que avanza el día (los nodos crecen por la tarde).
