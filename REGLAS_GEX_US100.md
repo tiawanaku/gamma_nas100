@@ -91,3 +91,7 @@ Los niveles GEX vienen de opciones sobre **NDX / QQQ / NQ**. El CFD no cotiza al
 | Call Wall | Techo | Fade o squeeze (según aceptación) |
 | Zero Gamma | Línea de régimen | Encima = chop/fade · Debajo = caos/trend |
 | Put Wall | Piso | Rebote brusco (con confirmación) |
+
+## 6. Lecciones aprendidas
+- **07-dic-2026:** en los primeros 15–30 minutos la vista **VOLUME** tiene muy pocos contratos y puede dar walls engañosos. Comparar siempre con la vista **OPEN INTEREST**. Si se contradicen, manda la de mayor magnitud de gamma y se reduce el tamaño de la posición.
+- El spot de pre-market puede estar desactualizado: medir el offset del CFD solo con datos en vivo (después de las 09:30).
